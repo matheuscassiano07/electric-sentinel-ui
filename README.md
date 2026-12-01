@@ -1,73 +1,45 @@
-# Welcome to your Lovable project
+<p align="center">
+  <img src=".github/capa.svg" width="100%" alt="Sentinela Elétrico: dashboard de intensidade de carbono" />
+</p>
 
-## Project info
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white&labelColor=000000" alt="HTML5" />
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white&labelColor=000000" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Chart.js-000000?style=for-the-badge&logo=chartdotjs&logoColor=white&labelColor=000000" alt="Chart.js" />
+  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white&labelColor=000000" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white&labelColor=000000" alt="React" />
+</p>
 
-**URL**: https://lovable.dev/projects/2080cfa4-dfa1-4c6b-8a68-0f9c19db865b
+## Sobre
+Protótipo de interface do Sentinela Elétrico, um dashboard para acompanhar a intensidade de carbono da energia elétrica e receber alertas preditivos. Todos os dados são simulados no front-end, sem backend. O foco é o design da interface em tema escuro.
 
-## How can I edit this code?
+## O que ele faz
+- Tela de dashboard com intensidade de carbono atual (gCO₂eq/kWh), alerta de pico previsto e tendência de 24 horas
+- Gráfico de linha com o histórico de intensidade das últimas 24 horas (Chart.js)
+- Tela de relatórios gerados por IA, com texto de exemplo
+- Tela de configurações com alerta por e-mail e limite de intensidade, guardados em memória
+- Navegação lateral entre as três telas
 
-There are several ways of editing your application.
+## Tecnologias
+| Camada | Ferramentas |
+|---|---|
+| Versão em uso (`index.html`) | HTML, CSS e JavaScript puros, Chart.js e Feather Icons por CDN |
+| Versão anterior (`src/`) | React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui, Recharts |
 
-**Use Lovable**
+## Como rodar
+A versão ativa é estática e não precisa de build. Abra `index.html` no navegador ou sirva a pasta:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/2080cfa4-dfa1-4c6b-8a68-0f9c19db865b) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```bash
+npx serve .
 ```
 
-**Edit a file directly in GitHub**
+Os scripts do Vite (`npm install` e `npm run dev`) só se aplicam à versão React em `src/`, que foi deixada de lado em um commit de volta ao JavaScript puro e não é carregada pelo `index.html` atual.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Estrutura
+```
+index.html, style.css, app.js   versão ativa em JavaScript puro, com dados simulados
+src/                            versão React com shadcn/ui (Dashboard, Reports, Settings)
+```
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/2080cfa4-dfa1-4c6b-8a68-0f9c19db865b) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+---
+<sub>Feito por <a href="https://github.com/matheuscassiano07">Matheus Cassiano</a> · <a href="https://linkedin.com/in/matheus-cassiano-">LinkedIn</a></sub>
